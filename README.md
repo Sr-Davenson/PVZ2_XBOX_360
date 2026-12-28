@@ -31,7 +31,7 @@ Estos archivos deben estar **juntos en la misma carpeta**:
 
 | Archivo | Contenido | Tamaño aproximado |
 |---|---|---|
-| `PvZ2_Xbox360.xex` | El juego | 5 MB |
+| `default.xex` | El juego | 5 MB |
 | `data.pak` | Niveles, datos y animaciones | 40 MB |
 | `textures.pak` | Imágenes | 750 MB |
 | `audio.pak` | Música y sonidos | 1,27 GB |
@@ -39,13 +39,13 @@ Estos archivos deben estar **juntos en la misma carpeta**:
 ### En la consola
 
 1. Copia la carpeta al disco duro o a una memoria USB, por ejemplo en `Hdd1:\Games\PvZ2\`.
-2. Abre `PvZ2_Xbox360.xex` desde tu lanzador (Aurora, por ejemplo).
+2. Abre `default.xex` desde tu lanzador (Aurora, por ejemplo).
 
 **Carátula en Aurora (opcional):** copia `cover/50565A32` dentro de `Aurora\User\Import\` y elige **Settings > Assets > Import**.
 
 ### En Xenia Canary
 
-Arrastra `PvZ2_Xbox360.xex` sobre `xenia_canary.exe`, o ábrelo desde el menú del emulador.
+Arrastra `defeault.xex` sobre `xenia_canary.exe`, o ábrelo desde el menú del emulador.
 
 ## Controles
 
